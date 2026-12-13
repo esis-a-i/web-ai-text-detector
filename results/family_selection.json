@@ -1,0 +1,136 @@
+[
+  {
+    "family": "DeepSeek",
+    "tag": "logo_DeepSeek-V4-Flash-0731",
+    "hidden": [
+      "DeepSeek-V4-Flash-0731"
+    ],
+    "n_train": 2286,
+    "n_val": 770,
+    "n_test": 890,
+    "n_pairs": 240,
+    "weights": {
+      "style_lm": 0.5,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": 0.3919186592102051,
+      "embedding": 1.1425175666809082,
+      "style": -1.2927590407800589,
+      "style_lm": -0.1327281178953566,
+      "style_mix": -0.6088305710972001,
+      "style_gap": -0.9578239015296168,
+      "tuned_public": 1.765625,
+      "tuned": 1.78125,
+      "decoder": -2.609375,
+      "judge": 0.0,
+      "fusion": -1.1877901823035182
+    },
+    "val_ap": 0.9425338931892555
+  },
+  {
+    "family": "Llama",
+    "tag": "family_Llama",
+    "hidden": [
+      "Llama-2-7b-chat-hf",
+      "Llama-3.1-70B-Instruct"
+    ],
+    "n_train": 2355,
+    "n_val": 802,
+    "n_test": 790,
+    "n_pairs": 240,
+    "weights": {
+      "style_lm": 0.5,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": -0.1238460540771484,
+      "embedding": 0.1398102045059204,
+      "style": -0.3489918735934732,
+      "style_lm": -0.6443954067266765,
+      "style_mix": -0.3044252112810637,
+      "style_gap": -0.5113704729661916,
+      "tuned_public": 0.095703125,
+      "tuned": 1.0078125,
+      "decoder": -0.9140625,
+      "judge": 0.0,
+      "fusion": -1.0889592194886826
+    },
+    "val_ap": 0.9540584306000442
+  },
+  {
+    "family": "Mistral",
+    "tag": "logo_Mistral-7B-Instruct-v0.3",
+    "hidden": [
+      "Mistral-7B-Instruct-v0.3"
+    ],
+    "n_train": 2388,
+    "n_val": 813,
+    "n_test": 738,
+    "n_pairs": 240,
+    "weights": {
+      "style_lm": 0.5,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": 0.1370668411254882,
+      "embedding": 0.2789120078086853,
+      "style": 0.1260972898137865,
+      "style_lm": -1.2929710437863275,
+      "style_mix": -0.6868255576507606,
+      "style_gap": -0.0960174011864186,
+      "tuned_public": 0.6953125,
+      "tuned": 0.8359375,
+      "decoder": -0.9375,
+      "judge": 0.0,
+      "fusion": -1.3149993515721259
+    },
+    "val_ap": 0.9565106632718263
+  },
+  {
+    "family": "Qwen",
+    "tag": "family_Qwen",
+    "hidden": [
+      "Qwen2-72B-Instruct",
+      "Qwen3.5-122B-A10B-FP8-fix"
+    ],
+    "n_train": 2188,
+    "n_val": 734,
+    "n_test": 1039,
+    "n_pairs": 96,
+    "weights": {
+      "style_lm": 0.0,
+      "style_mix": 0.5,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": 0.4768166542053222,
+      "embedding": 0.9979785084724426,
+      "style": -0.7660430754582801,
+      "style_lm": -1.2828899941132623,
+      "style_mix": -0.5612675902278531,
+      "style_gap": -0.6242945708656006,
+      "tuned_public": 0.43554688,
+      "tuned": 0.6640625,
+      "decoder": 0.02319336,
+      "judge": 0.0,
+      "fusion": 0.3091352325469048
+    },
+    "val_ap": 0.9411592378401898
+  }
+]

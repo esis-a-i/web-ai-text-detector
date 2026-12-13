@@ -1,0 +1,7 @@
+a,b,exact_text,same_host
+public,pairs,0,0
+public,web,0,235
+public,reference,0,0
+pairs,web,0,0
+pairs,reference,0,0
+web,reference,0,0

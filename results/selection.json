@@ -1,0 +1,310 @@
+[
+  {
+    "tag": "fold0",
+    "n_train": 2475,
+    "n_val": 838,
+    "n_test": 800,
+    "weights": {
+      "style_lm": 0.25,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.25,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": 0.0992755889892578,
+      "embedding": 0.7147045135498047,
+      "style": -0.3959748770665254,
+      "style_lm": -0.2403237777607396,
+      "style_mix": -0.2698979146937966,
+      "style_gap": -0.6103201589596068,
+      "tuned_public": 1.21875,
+      "tuned": 0.390625,
+      "decoder": 0.08691406,
+      "judge": 0.0,
+      "fusion": 0.5910037267744122
+    },
+    "val_ap": 0.9643577800881236
+  },
+  {
+    "tag": "fold1",
+    "n_train": 2457,
+    "n_val": 818,
+    "n_test": 838,
+    "weights": {
+      "style_lm": 0.0,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.25,
+      "decoder": 0.75
+    },
+    "thresholds": {
+      "tfidf": 0.2751889228820801,
+      "embedding": 0.4841600656509399,
+      "style": -0.2951260883960485,
+      "style_lm": -0.4310029841041286,
+      "style_mix": 0.3260253824380384,
+      "style_gap": -0.2858835611907164,
+      "tuned_public": -0.23535156,
+      "tuned": -0.5625,
+      "decoder": 0.17285156,
+      "judge": 0.0,
+      "fusion": -0.697265625
+    },
+    "val_ap": 0.9839676773783302
+  },
+  {
+    "tag": "fold2",
+    "n_train": 2429,
+    "n_val": 866,
+    "n_test": 818,
+    "weights": {
+      "style_lm": 0.0,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.25,
+      "decoder": 0.75
+    },
+    "thresholds": {
+      "tfidf": 0.2380523681640625,
+      "embedding": -0.0550789833068847,
+      "style": -0.1600775395043003,
+      "style_lm": -0.823525806621441,
+      "style_mix": -0.8603123707604451,
+      "style_gap": -0.8621991297090281,
+      "tuned_public": 0.3359375,
+      "tuned": 1.515625,
+      "decoder": 2.125,
+      "judge": 0.0,
+      "fusion": 0.5244140625
+    },
+    "val_ap": 0.971229710013856
+  },
+  {
+    "tag": "fold3",
+    "n_train": 2456,
+    "n_val": 791,
+    "n_test": 866,
+    "weights": {
+      "style_lm": 0.25,
+      "style_mix": 0.25,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": -0.124906301498413,
+      "embedding": -0.0121175050735473,
+      "style": -0.2760064563910691,
+      "style_lm": -0.636278499527485,
+      "style_mix": 0.0586665841390088,
+      "style_gap": -0.5484728812085328,
+      "tuned_public": 1.3828125,
+      "tuned": 0.76953125,
+      "decoder": -0.34375,
+      "judge": 0.0,
+      "fusion": 0.30596160842551856
+    },
+    "val_ap": 0.9735989635426725
+  },
+  {
+    "tag": "fold4",
+    "n_train": 2522,
+    "n_val": 800,
+    "n_test": 791,
+    "weights": {
+      "style_lm": 0.25,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.75
+    },
+    "thresholds": {
+      "tfidf": -0.029390811920166,
+      "embedding": 0.6511284112930298,
+      "style": -0.1605914631549077,
+      "style_lm": 0.3555777341925552,
+      "style_mix": -0.6783200314154436,
+      "style_gap": -0.0976265973135511,
+      "tuned_public": 0.19921875,
+      "tuned": 0.78125,
+      "decoder": -2.234375,
+      "judge": 0.0,
+      "fusion": -1.3872355731560102
+    },
+    "val_ap": 0.9557358499936845
+  },
+  {
+    "tag": "logo_DeepSeek-V4-Flash-0731",
+    "n_train": 2286,
+    "n_val": 770,
+    "n_test": 890,
+    "weights": {
+      "style_lm": 0.5,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": 0.3919186592102051,
+      "embedding": 1.1425175666809082,
+      "style": -1.2927590407800589,
+      "style_lm": -0.1327281178953566,
+      "style_mix": -0.6088305710972001,
+      "style_gap": -0.9578239015296168,
+      "tuned_public": 1.765625,
+      "tuned": 1.78125,
+      "decoder": -2.609375,
+      "judge": 0.0,
+      "fusion": -1.1877901823035182
+    },
+    "val_ap": 0.9425338931892555
+  },
+  {
+    "tag": "logo_Llama-2-7b-chat-hf",
+    "n_train": 2458,
+    "n_val": 834,
+    "n_test": 640,
+    "weights": {
+      "style_lm": 0.5,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": 0.0206494331359863,
+      "embedding": 0.2203684151172638,
+      "style": -0.8370418766077471,
+      "style_lm": -0.2628663924309127,
+      "style_mix": -0.7428178614524205,
+      "style_gap": -1.0862692075117184,
+      "tuned_public": 0.9453125,
+      "tuned": 0.86328125,
+      "decoder": -0.296875,
+      "judge": 0.0,
+      "fusion": -0.6031549501902116
+    },
+    "val_ap": 0.9601857041201849
+  },
+  {
+    "tag": "logo_Llama-3.1-70B-Instruct",
+    "n_train": 2372,
+    "n_val": 806,
+    "n_test": 766,
+    "weights": {
+      "style_lm": 0.0,
+      "style_mix": 0.5,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": -0.2340712547302246,
+      "embedding": 0.5436360239982605,
+      "style": -0.834987019302213,
+      "style_lm": 0.018675078015391,
+      "style_mix": -0.7736407752560203,
+      "style_gap": -0.4737318257708873,
+      "tuned_public": 1.3984375,
+      "tuned": 0.9140625,
+      "decoder": 0.3515625,
+      "judge": 0.0,
+      "fusion": -0.6513899668430607
+    },
+    "val_ap": 0.9534604165954073
+  },
+  {
+    "tag": "logo_Mistral-7B-Instruct-v0.3",
+    "n_train": 2388,
+    "n_val": 813,
+    "n_test": 738,
+    "weights": {
+      "style_lm": 0.5,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": 0.1370668411254882,
+      "embedding": 0.2789120078086853,
+      "style": 0.1260972898137865,
+      "style_lm": -1.2929710437863275,
+      "style_mix": -0.6868255576507606,
+      "style_gap": -0.0960174011864186,
+      "tuned_public": 0.6953125,
+      "tuned": 0.8359375,
+      "decoder": -0.9375,
+      "judge": 0.0,
+      "fusion": -1.3149993515721259
+    },
+    "val_ap": 0.9565106632718263
+  },
+  {
+    "tag": "logo_Qwen2-72B-Instruct",
+    "n_train": 2331,
+    "n_val": 794,
+    "n_test": 815,
+    "weights": {
+      "style_lm": 0.25,
+      "style_mix": 0.25,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.0,
+      "decoder": 0.5
+    },
+    "thresholds": {
+      "tfidf": -0.1946284770965576,
+      "embedding": 0.573344886302948,
+      "style": -0.4936633105952889,
+      "style_lm": -0.7452520360520241,
+      "style_mix": -0.4519317856186202,
+      "style_gap": -1.058982278242644,
+      "tuned_public": 0.10107422,
+      "tuned": 1.4765625,
+      "decoder": -0.98828125,
+      "judge": 0.0,
+      "fusion": -0.7538123396616587
+    },
+    "val_ap": 0.94398276838901
+  },
+  {
+    "tag": "logo_Qwen3.5-122B-A10B-FP8-fix",
+    "n_train": 2332,
+    "n_val": 773,
+    "n_test": 840,
+    "weights": {
+      "style_lm": 0.5,
+      "style_mix": 0.0,
+      "style_gap": 0.0,
+      "tuned_public": 0.0,
+      "tuned": 0.25,
+      "decoder": 0.25
+    },
+    "thresholds": {
+      "tfidf": 0.1635265350341797,
+      "embedding": 0.2874590754508972,
+      "style": -0.3270393999152353,
+      "style_lm": -0.7190609296264546,
+      "style_mix": -0.2231328853363879,
+      "style_gap": 0.013832796616569,
+      "tuned_public": 1.34375,
+      "tuned": 2.359375,
+      "decoder": 0.71875,
+      "judge": 0.0,
+      "fusion": 0.4633983186347189
+    },
+    "val_ap": 0.9609632352365461
+  }
+]

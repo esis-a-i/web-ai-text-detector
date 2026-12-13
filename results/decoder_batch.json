@@ -1,0 +1,10 @@
+{
+  "n": 838,
+  "best_validation_ap": 0.9612636651840454,
+  "isolated_ap": 0.9612636651840454,
+  "in_full_ap": 0.9607213153394707,
+  "max_abs_delta": 0.375,
+  "mean_abs_delta": 0.00942068168556086,
+  "changed": 0,
+  "threshold": 0.08691406
+}

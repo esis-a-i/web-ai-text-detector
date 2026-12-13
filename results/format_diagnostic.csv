@@ -1,0 +1,6 @@
+pool,lang,n,positive_rate,accuracy
+public,en,2864,0.1962290502793296,1.0
+public,other,235,0.05531914893617021,1.0
+public,ru,1014,0.41222879684418146,1.0
+early,en,1000,1.0,
+early,ru,1000,0.991,

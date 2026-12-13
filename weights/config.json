@@ -1,0 +1,16 @@
+{
+  "base_model": "Qwen/Qwen3-0.6B-Base",
+  "base_revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+  "max_chars": 18000,
+  "max_tokens": 512,
+  "lora_rank": 8,
+  "lora_layers": 12,
+  "threshold": 0.08691406,
+  "decoder_files": [
+    "decoder_fold0.safetensors",
+    "decoder_fold1.safetensors",
+    "decoder_fold2.safetensors",
+    "decoder_fold3.safetensors",
+    "decoder_fold4.safetensors"
+  ]
+}

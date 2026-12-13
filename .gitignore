@@ -1,0 +1,12 @@
+/.venv/
+/cache/
+__pycache__/
+*.pyc
+.DS_Store
+/data/public.parquet
+/public.jsonl
+/input.jsonl
+/predictions.csv
+/sample_test.csv
+*.log
+.ruff_cache/

@@ -1,0 +1,17 @@
+generator,lang,filter_reason,n
+Qwen/Qwen3-1.7B,en,initial_check,17
+Qwen/Qwen3-1.7B,en,kept,155
+Qwen/Qwen3-1.7B,en,near_copy,3
+Qwen/Qwen3-1.7B,en,verbatim,25
+Qwen/Qwen3-1.7B,ru,initial_check,41
+Qwen/Qwen3-1.7B,ru,kept,124
+Qwen/Qwen3-1.7B,ru,near_copy,6
+Qwen/Qwen3-1.7B,ru,short_continuation,2
+Qwen/Qwen3-1.7B,ru,verbatim,27
+Qwen/Qwen3-4B-Instruct-2507,en,initial_check,2
+Qwen/Qwen3-4B-Instruct-2507,en,kept,198
+Qwen/Qwen3-4B-Instruct-2507,ru,kept,200
+human,en,kept,200
+human,ru,kept,200
+microsoft/Phi-3.5-mini-instruct,en,kept,200
+microsoft/Phi-3.5-mini-instruct,ru,kept,200

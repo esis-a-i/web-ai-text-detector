@@ -1,0 +1,14 @@
+-r requirements.txt
+catboost>=1.2.7
+datasets>=3.0.0
+lightgbm>=4.5.0
+matplotlib>=3.9.0
+openai>=1.50.0
+pandas>=2.2.0
+peft>=0.14.0
+pyarrow>=18.0.0
+scikit-learn>=1.5.0
+scipy>=1.14.0
+semhash>=0.4.0
+sentence-transformers>=3.3.0
+textstat>=0.7.4

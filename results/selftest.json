@@ -1,0 +1,60 @@
+{
+  "edge": {
+    "n": 9,
+    "seconds": 4.257836361997761,
+    "device": "NVIDIA GeForce RTX 3090",
+    "peak_vram_mib": 1872.0,
+    "peak_ram_mib": 2084.1
+  },
+  "sample": {
+    "n": 20,
+    "seconds": 5.084070816999883,
+    "device": "NVIDIA GeForce RTX 3090",
+    "peak_vram_mib": 2420.0,
+    "peak_ram_mib": 2083.6
+  },
+  "public": {
+    "n": 4113,
+    "seconds": 260.63286315200094,
+    "device": "NVIDIA GeForce RTX 3090",
+    "peak_vram_mib": 17982.0,
+    "peak_ram_mib": 2137.4
+  },
+  "heldout_comparison": {
+    "n": 800,
+    "decisions_changed": 16,
+    "score_max_delta": 9.532167191191098
+  },
+  "subset": {
+    "n": 800,
+    "seconds": 53.25598644099955,
+    "device": "NVIDIA GeForce RTX 3090",
+    "peak_vram_mib": 5150.0,
+    "peak_ram_mib": 2094.9
+  },
+  "subset_vs_full": {
+    "n": 800,
+    "decisions_changed": 0,
+    "score_max_delta": 0.21249961853027344,
+    "mean_abs_delta": 0.017691119983792355,
+    "score_changes_over_1e-3": 387
+  },
+  "run_1": {
+    "n": 3000,
+    "seconds": 191.47170578299847,
+    "device": "NVIDIA GeForce RTX 3090",
+    "peak_vram_mib": 14050.0,
+    "peak_ram_mib": 2123.3
+  },
+  "run_2": {
+    "n": 3000,
+    "seconds": 191.63643903500633,
+    "device": "NVIDIA GeForce RTX 3090",
+    "peak_vram_mib": 14050.0,
+    "peak_ram_mib": 2123.1
+  },
+  "repeated": {
+    "decisions_changed": 0,
+    "score_max_delta": 0.0
+  }
+}

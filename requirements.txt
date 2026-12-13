@@ -1,5 +1,8 @@
-huggingface-hub>=0.30.0
-numpy>=2.0.0
-safetensors>=0.5.0
-torch>=2.5.0
-transformers>=4.51.0
+einops>=0.8
+flash-linear-attention>=0.6
+huggingface-hub>=2.4
+numpy>=1.26
+peft>=0.15
+safetensors>=0.4
+torch>=2.4
+transformers>=5.6.2

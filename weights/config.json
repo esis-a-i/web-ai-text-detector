@@ -1,16 +1,36 @@
 {
-  "base_model": "Qwen/Qwen3-0.6B-Base",
-  "base_revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+  "base_model": "VoightKampffLabs/voi-slop-detect-4B",
+  "base_revision": "2d90d6364b6ea8686479ce8e3bb6237fec064c7d",
   "max_chars": 18000,
-  "max_tokens": 512,
-  "lora_rank": 8,
-  "lora_layers": 12,
-  "threshold": 0.08691406,
-  "decoder_files": [
-    "decoder_fold0.safetensors",
-    "decoder_fold1.safetensors",
-    "decoder_fold2.safetensors",
-    "decoder_fold3.safetensors",
-    "decoder_fold4.safetensors"
+  "max_tokens": 768,
+  "threshold": 0.721715,
+  "adapters": [
+    "fold0",
+    "fold1",
+    "fold2",
+    "fold3",
+    "fold4"
+  ],
+  "norm_stats": [
+    [
+      -5.063357,
+      11.026382
+    ],
+    [
+      -6.827681,
+      13.199978
+    ],
+    [
+      -5.102539,
+      8.834486
+    ],
+    [
+      -4.1548,
+      8.356169
+    ],
+    [
+      -7.410713,
+      10.122361
+    ]
   ]
 }

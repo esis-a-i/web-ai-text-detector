@@ -19,6 +19,8 @@ def verify_cpu():
         exp = evaluate(labels, oof[["id", name, "pred_" + name]].set_axis(["id", "score", "pred"], axis=1), n_boot=0)
         assert all(np.isclose(summary[name][k], exp[k], atol=1e-10) and np.isclose(overall.at[name, k], exp[k], atol=1e-10) for k in ("pr_auc", "roc_auc", "tpr_at_fpr_1pct", "f1", "fpr", "tpr"))
     assert read_csv(RESULTS / "heldout_generators.csv").tag.nunique() == 6 and len(read_csv(RESULTS / "family_metrics.csv")) == 44
+    cfg = json.loads(Path("weights/config.json").read_text())
+    assert all((Path("weights") / a / "adapter_model.safetensors").exists() for a in cfg.get("adapters", []))
     assert len(pd.read_parquet("data/pairs.parquet")) == 1600 and pd.read_parquet("data/matched.parquet").groupby("group_id").length.nunique().eq(1).all()
     cc, web, neg, pos = read_csv("cc_share.csv"), read_csv(RESULTS / "cc_predictions.csv"), read_csv(RESULTS / "cc_negatives.csv"), read_csv(RESULTS / "calibration_sources.csv")
     assert list(cc.columns) == ["year", "lang", "domain", "n_docs", "raw_share", "corrected_share", "ci_low", "ci_high"]
